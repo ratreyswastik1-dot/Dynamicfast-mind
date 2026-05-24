@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiant Skin Dermatology | Advanced Dermatology for Healthy, Glowing Skin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .clinic-blue { color: #003B5C; }
+        .bg-clinic-blue { background-color: #003B5C; }
+        .clinic-teal { color: #008080; }
+        .bg-clinic-teal { background-color: #008080; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-clinic-blue rounded-full flex items-center justify-center text-white">
+                    <i data-lucide="sparkles"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight clinic-blue uppercase">Radiant Skin</span>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="text-sm font-medium hover:text-clinic-teal transition-colors">About</a>
+                <a href="#treatments" class="text-sm font-medium hover:text-clinic-teal transition-colors">Treatments</a>
+                <a href="#results" class="text-sm font-medium hover:text-clinic-teal transition-colors">Results</a>
+                <a href="#reviews" class="text-sm font-medium hover:text-clinic-teal transition-colors">Reviews</a>
+                <a href="#contact" class="text-sm font-medium hover:text-clinic-teal transition-colors">Contact</a>
+                <a href="#contact" class="bg-clinic-blue text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-opacity-90 transition-all">Book a Consultation</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden p-2 text-slate-600" id="mobile-menu-button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white border-t border-slate-100" id="mobile-menu" role="navigation">
+            <div class="flex flex-col p-6 gap-4">
+                <a href="#about" class="text-base font-medium">About</a>
+                <a href="#treatments" class="text-base font-medium">Treatments</a>
+                <a href="#results" class="text-base font-medium">Results</a>
+                <a href="#reviews" class="text-base font-medium">Reviews</a>
+                <a href="#contact" class="text-base font-medium">Contact</a>
+                <a href="#contact" class="bg-clinic-blue text-white px-5 py-3 rounded-xl text-center font-semibold">Book a Consultation</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-white pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden">
+            <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+                <div class="z-10">
+                    <span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wider text-clinic-teal uppercase bg-teal-50 rounded-full border border-teal-100">
+                        Premium Skin Care Excellence
+                    </span>
+                    <h1 class="text-4xl lg:text-6xl font-bold clinic-blue leading-tight mb-6">
+                        Advanced Dermatology for <span class="text-clinic-teal italic">Healthy, Glowing</span> Skin.
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 max-w-xl leading-relaxed">
+                        Expert medical and aesthetic care tailored to your unique skin needs. Discover a more radiant version of yourself with our board-certified treatments.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-clinic-blue text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-opacity-90 transition-all text-center shadow-lg shadow-blue-900/10">
+                            Book a Consultation
+                        </a>
+                        <a href="#treatments" class="px-8 py-4 rounded-full text-lg font-bold text-clinic-blue hover:bg-slate-50 transition-all text-center border border-slate-200">
+                            View Treatments
+                        </a>
+                    </div>
+                    <div class="mt-10 flex items-center gap-4">
+                        <div class="flex -space-x-2">
+                            <img src="https://i.pravatar.cc/40?img=1" class="w-10 h-10 rounded-full border-2 border-white" alt="Patient">
+                            <img src="https://i.pravatar.cc/40?img=2" class="w-10 h-10 rounded-full border-2 border-white" alt="Patient">
+                            <img src="https://i.pravatar.cc/40?img=3" class="w-10 h-10 rounded-full border-2 border-white" alt="Patient">
+                        </div>
+                        <p class="text-sm text-slate-500">
+                            <span class="font-bold text-slate-900">500+</span> Satisfied Patients this month
+                        </p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -top-12 -right-12 w-64 h-64 bg-teal-50 rounded-full blur-3xl opacity-60"></div>
+                    <div class="absolute -bottom-12 -left-12 w-64 h-64 bg-blue-50 rounded-full blur-3xl opacity-60"></div>
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5]">
+                        <img src="https://images.unsplash.com/photo-1629909613654-284990c0bc1a?auto=format&fit=crop&q=80&w=1200" alt="Modern Dermatology Clinic" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h2 class="text-3xl lg:text-4xl font-bold clinic-blue mb-6">Redefining Skin Health with Integrity</h2>
+                        <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                            At Radiant Skin Dermatology, we believe that healthy skin is the foundation of confidence. Our philosophy centers on medical integrity, personalized care, and the latest advancements in aesthetic science.
+                        </p>
+                        <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                            Whether you're seeking treatment for a persistent medical condition or looking to enhance your natural beauty, our team provides a compassionate, evidence-based approach to help you achieve your goals.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="flex items-start gap-3">
+                                <div class="mt-1 text-clinic-teal"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+                                <div>
+                                    <h4 class="font-bold clinic-blue">Personalized</h4>
+                                    <p class="text-sm text-slate-500">Custom plans for every skin type.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="mt-1 text-clinic-teal"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+                                <div>
+                                    <h4 class="font-bold clinic-blue">Advanced</h4>
+                                    <p class="text-sm text-slate-500">Cutting-edge clinical technology.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 lg:p-12 rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-100">
+                        <div class="flex flex-col md:flex-row gap-8 items-center md:items-start">
+                            <div class="w-32 h-32 lg:w-40 lg:h-40 rounded-2xl overflow-hidden flex-shrink-0 bg-slate-100 shadow-inner">
+                                <img src="https://images.unsplash.com/photo-1559839734-2b71f1536783?auto=format&fit=crop&q=80&w=400" alt="Dr. Sarah Mitchell" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <span class="text-clinic-teal font-bold text-sm tracking-widest uppercase">Meet the Expert</span>
+                                <h3 class="text-2xl font-bold clinic-blue mt-1 mb-2">Dr. Sarah Mitchell, MD</h3>
+                                <p class="text-slate-500 font-medium mb-4 italic">Board-Certified Dermatologist</p>
+                                <p class="text-slate-600 leading-relaxed mb-6">
+                                    An Ivy League graduate with over 10 years of clinical experience, Dr. Mitchell is passionate about combining medical precision with aesthetic artistry. She has dedicated her career to helping patients achieve transformative results through science-backed treatments.
+                                </p>
+                                <div class="flex items-center gap-4">
+                                    <div class="px-3 py-1 bg-slate-100 rounded text-xs font-bold text-slate-500 uppercase tracking-tighter">Harvard Medical</div>
+                                    <div class="px-3 py-1 bg-slate-100 rounded text-xs font-bold text-slate-500 uppercase tracking-tighter">10+ Yrs Exp</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold clinic-blue mb-4">Why Patients Trust Us</h2>
+                    <p class="text-slate-600">Our commitment to excellence ensures you receive the highest standard of care in a comfortable, modern environment.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Point 1 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-lg hover:shadow-slate-200/50 transition-all group">
+                        <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-clinic-teal mb-6 shadow-sm group-hover:bg-clinic-teal group-hover:text-white transition-colors">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <h3 class="text-xl font-bold clinic-blue mb-3">Board-Certified Expertise</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Our clinical team is led by board-certified specialists with elite medical training.</p>
+                    </div>
+                    <!-- Point 2 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-lg hover:shadow-slate-200/50 transition-all group">
+                        <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-clinic-teal mb-6 shadow-sm group-hover:bg-clinic-teal group-hover:text-white transition-colors">
+                            <i data-lucide="cpu"></i>
+                        </div>
+                        <h3 class="text-xl font-bold clinic-blue mb-3">State-of-the-Art Technology</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">We invest in the latest FDA-approved lasers and diagnostic tools for optimal safety.</p>
+                    </div>
+                    <!-- Point 3 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-lg hover:shadow-slate-200/50 transition-all group">
+                        <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-clinic-teal mb-6 shadow-sm group-hover:bg-clinic-teal group-hover:text-white transition-colors">
+                            <i data-lucide="clipboard-list"></i>
+                        </div>
+                        <h3 class="text-xl font-bold clinic-blue mb-3">Customized Treatment Plans</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">No two skins are alike. We design bespoke regimens tailored to your specific biology.</p>
+                    </div>
+                    <!-- Point 4 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-lg hover:shadow-slate-200/50 transition-all group">
+                        <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-clinic-teal mb-6 shadow-sm group-hover:bg-clinic-teal group-hover:text-white transition-colors">
+                            <i data-lucide="heart"></i>
+                        </div>
+                        <h3 class="text-xl font-bold clinic-blue mb-3">Patient-First Care</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Experience a welcoming, boutique-style clinical environment focused on your comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatment Technologies -->
+        <section id="treatments" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                    <div class="max-w-2xl">
+                        <h2 class="text-3xl lg:text-4xl font-bold clinic-blue mb-4">Core Treatments & Technology</h2>
+                        <p class="text-slate-600">Advanced solutions for medical and cosmetic skin concerns, powered by precision technology.</p>
+                    </div>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-clinic-teal font-bold hover:gap-3 transition-all">
+                        Explore All Services <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Laser Skin Resurfacing -->
+                    <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 group hover:shadow-2xl hover:shadow-blue-900/5 transition-all">
+                        <div class="h-64 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1614806687431-435904c76e43?auto=format&fit=crop&q=80&w=800" alt="Laser Treatment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold clinic-blue uppercase">Technology</div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold clinic-blue mb-3">Laser Skin Resurfacing</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Utilizing Fractionated Laser technology to precisely target acne scars, fine lines, and sun damage for a smoother complexion.</p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="zap" class="w-4 h-4 text-clinic-teal"></i> Fractionated CO2</li>
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="zap" class="w-4 h-4 text-clinic-teal"></i> Scar Revision</li>
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="zap" class="w-4 h-4 text-clinic-teal"></i> Skin Tightening</li>
+                            </ul>
+                            <a href="#" class="text-clinic-blue font-bold text-sm hover:underline">Learn More</a>
+                        </div>
+                    </div>
+                    <!-- Medical Dermatology -->
+                    <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 group hover:shadow-2xl hover:shadow-blue-900/5 transition-all">
+                        <div class="h-64 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1579154767015-376b3aa97ac3?auto=format&fit=crop&q=80&w=800" alt="Medical Dermatology" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold clinic-blue uppercase">Clinical</div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold clinic-blue mb-3">Medical Dermatology</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Comprehensive care for skin health, including chronic conditions, preventive screenings, and diagnostic excellence.</p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="shield-check" class="w-4 h-4 text-clinic-teal"></i> Acne & Eczema</li>
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="shield-check" class="w-4 h-4 text-clinic-teal"></i> Mole & Skin Cancer Checks</li>
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="shield-check" class="w-4 h-4 text-clinic-teal"></i> Psoriasis Management</li>
+                            </ul>
+                            <a href="#" class="text-clinic-blue font-bold text-sm hover:underline">Learn More</a>
+                        </div>
+                    </div>
+                    <!-- Injectables & Aesthetics -->
+                    <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 group hover:shadow-2xl hover:shadow-blue-900/5 transition-all">
+                        <div class="h-64 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800" alt="Injectables" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold clinic-blue uppercase">Aesthetics</div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold clinic-blue mb-3">Injectables & Aesthetics</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Expertly administered Botox, fillers, and peels to enhance your natural features with subtle, refreshed results.</p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="sparkle" class="w-4 h-4 text-clinic-teal"></i> Botox & Dermal Fillers</li>
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="sparkle" class="w-4 h-4 text-clinic-teal"></i> Chemical Peels</li>
+                                <li class="flex items-center gap-2 text-sm text-slate-500"><i data-lucide="sparkle" class="w-4 h-4 text-clinic-teal"></i> Precision Techniques</li>
+                            </ul>
+                            <a href="#" class="text-clinic-blue font-bold text-sm hover:underline">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before and After Gallery -->
+        <section id="results" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold clinic-blue mb-4">Patient Transformations</h2>
+                    <p class="text-slate-600">Real results from our customized treatment plans. Individual results may vary.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Case 1 -->
+                    <div class="group">
+                        <div class="relative aspect-[4/3] rounded-3xl overflow-hidden mb-4 border border-slate-100">
+                            <div class="absolute inset-0 grid grid-cols-2">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1596755389378-7d0d244993e5?auto=format&fit=crop&q=80&w=400" alt="Acne Before" class="w-full h-full object-cover grayscale">
+                                    <div class="absolute bottom-3 left-3 bg-black/50 backdrop-blur text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-tighter">Before</div>
+                                </div>
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1596755389378-7d0d244993e5?auto=format&fit=crop&q=80&w=400" alt="Acne After" class="w-full h-full object-cover">
+                                    <div class="absolute bottom-3 right-3 bg-clinic-teal text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-tighter">After</div>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="font-bold clinic-blue">Acne Scar Treatment</h4>
+                        <p class="text-sm text-slate-500">After 3 sessions of Fractionated Laser</p>
+                    </div>
+                    <!-- Case 2 -->
+                    <div class="group">
+                        <div class="relative aspect-[4/3] rounded-3xl overflow-hidden mb-4 border border-slate-100">
+                            <div class="absolute inset-0 grid grid-cols-2">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=400" alt="Aging Before" class="w-full h-full object-cover grayscale">
+                                    <div class="absolute bottom-3 left-3 bg-black/50 backdrop-blur text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-tighter">Before</div>
+                                </div>
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=400" alt="Aging After" class="w-full h-full object-cover">
+                                    <div class="absolute bottom-3 right-3 bg-clinic-teal text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-tighter">After</div>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="font-bold clinic-blue">Anti-Aging Laser</h4>
+                        <p class="text-sm text-slate-500">After 2 sessions of Skin Tightening</p>
+                    </div>
+                    <!-- Case 3 -->
+                    <div class="group">
+                        <div class="relative aspect-[4/3] rounded-3xl overflow-hidden mb-4 border border-slate-100">
+                            <div class="absolute inset-0 grid grid-cols-2">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=400" alt="Pigmentation Before" class="w-full h-full object-cover grayscale">
+                                    <div class="absolute bottom-3 left-3 bg-black/50 backdrop-blur text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-tighter">Before</div>
+                                </div>
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=400" alt="Pigmentation After" class="w-full h-full object-cover">
+                                    <div class="absolute bottom-3 right-3 bg-clinic-teal text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-tighter">After</div>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="font-bold clinic-blue">Hyperpigmentation Therapy</h4>
+                        <p class="text-sm text-slate-500">After 4 sessions of Chemical Peels</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews & Testimonials -->
+        <section id="reviews" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold clinic-blue mb-4">What Our Patients Say</h2>
+                    <p class="text-slate-600">Join hundreds of patients who have experienced the Radiant Skin difference.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Review 1 -->
+                    <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
+                        <div class="flex gap-1 text-yellow-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-slate-600 italic mb-6 leading-relaxed">"The staff at Radiant Skin are incredible. Dr. Mitchell took the time to explain my acne treatment in detail. My skin hasn't looked this good in years!"</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-clinic-teal font-bold text-sm">AM</div>
+                            <div>
+                                <h4 class="font-bold clinic-blue text-sm">Amanda M.</h4>
+                                <p class="text-xs text-slate-400">Verified Patient via Zocdoc</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
+                        <div class="flex gap-1 text-yellow-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-slate-600 italic mb-6 leading-relaxed">"Highly professional environment. I had a mole check and some laser work done. The results were natural and the healing process was exactly as described."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-clinic-blue font-bold text-sm">JS</div>
+                            <div>
+                                <h4 class="font-bold clinic-blue text-sm">James S.</h4>
+                                <p class="text-xs text-slate-400">Verified Patient via Google</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
+                        <div class="flex gap-1 text-yellow-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-slate-600 italic mb-6 leading-relaxed">"A boutique experience from start to finish. The aesthetic results from my fillers are so subtle and beautiful. I wouldn't trust anyone else with my face."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-clinic-teal font-bold text-sm">RK</div>
+                            <div>
+                                <h4 class="font-bold clinic-blue text-sm">Rachel K.</h4>
+                                <p class="text-xs text-slate-400">Verified Patient via Google</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-slate-50 hidden lg:block -z-10"></div>
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-16">
+                    <div>
+                        <span class="text-clinic-teal font-bold text-sm tracking-widest uppercase">Contact Us</span>
+                        <h2 class="text-3xl lg:text-4xl font-bold clinic-blue mt-2 mb-6">Ready for Your <br>Transformation?</h2>
+                        <p class="text-slate-600 mb-10 max-w-md">Schedule your consultation today and take the first step towards the healthy, glowing skin you deserve.</p>
+
+                        <div class="space-y-8">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center text-clinic-teal">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold clinic-blue">Call Us</h4>
+                                    <p class="text-slate-500">(555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center text-clinic-teal">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold clinic-blue">Email Us</h4>
+                                    <p class="text-slate-500">info@radiantskin.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center text-clinic-teal">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold clinic-blue">Visit Us</h4>
+                                    <p class="text-slate-500">123 Aesthetic Plaza, Medical District <br>Beverly Hills, CA 90210</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 lg:p-12 rounded-3xl shadow-2xl shadow-blue-900/5 border border-slate-100">
+                        <form class="space-y-6">
+                            <div class="grid sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-bold text-slate-700 mb-2">First Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-clinic-teal/20 focus:border-clinic-teal" placeholder="Jane">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-slate-700 mb-2">Last Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-clinic-teal/20 focus:border-clinic-teal" placeholder="Doe">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Email Address</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-clinic-teal/20 focus:border-clinic-teal" placeholder="jane@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Service of Interest</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-clinic-teal/20 focus:border-clinic-teal">
+                                    <option>Select a service</option>
+                                    <option>Laser Skin Resurfacing</option>
+                                    <option>Medical Dermatology</option>
+                                    <option>Injectables & Aesthetics</option>
+                                    <option>Other / General Inquiry</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-clinic-teal/20 focus:border-clinic-teal" placeholder="How can we help you?"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-clinic-blue text-white py-4 rounded-xl font-bold hover:bg-opacity-95 transition-all shadow-lg shadow-blue-900/10">
+                                Book Consultation
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-clinic-teal rounded-full flex items-center justify-center text-white">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-lg font-bold tracking-tight uppercase">Radiant Skin</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Advanced dermatology care specializing in medical integrity and aesthetic excellence.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-clinic-teal transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-clinic-teal transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-clinic-teal transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#treatments" class="hover:text-white transition-colors">Treatments</a></li>
+                        <li><a href="#results" class="hover:text-white transition-colors">Results</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition-colors">Patient Reviews</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Hours of Operation</h4>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li class="flex justify-between"><span>Mon - Fri:</span> <span>9:00 AM - 6:00 PM</span></li>
+                        <li class="flex justify-between"><span>Saturday:</span> <span>10:00 AM - 4:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday:</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Stay Updated</h4>
+                    <p class="text-sm text-slate-400 mb-4">Join our newsletter for skin care tips and exclusive offers.</p>
+                    <div class="flex gap-2">
+                        <input type="email" class="bg-slate-800 border-none rounded-lg px-4 py-2 text-sm w-full focus:ring-1 focus:ring-clinic-teal" placeholder="Your email">
+                        <button class="bg-clinic-teal px-4 py-2 rounded-lg hover:bg-opacity-90 transition-all"><i data-lucide="send" class="w-4 h-4"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+                <p>&copy; 2024 Radiant Skin Dermatology. All rights reserved. | <a href="#" class="hover:underline">Privacy Policy</a> | <a href="#" class="hover:underline">Accessibility</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', !isHidden);
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Simple Form Interactivity (Optional)
+        const contactForm = document.querySelector('form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your interest! We will contact you shortly to schedule your consultation.');
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
